@@ -1,0 +1,6 @@
+wbgapi>=1.0
+pandas>=1.5
+numpy>=1.23
+statsmodels>=0.14
+scipy>=1.9
+matplotlib>=3.6
